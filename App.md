@@ -1,11 +1,11 @@
-# Discount App 
+# `Discount App` 
 
 This app has only one activity (view/screen). It shows items from three different aisles, namely "Produce", "Grocery"  and "LifeStyle".
 The main aim of the app is to detect nearby Bluetooth beacons. For demonstration purposes, every beacon has a designated region (in our case aisles).
 When any user comes near any beacon using Bluetooth ranging, the app will show the designated aisles items.
 
 ## `Main Screen`
-
+<img src="https://github.com/rojatkaraditi/ShoppingWithBeacons/blob/master/Images/Screenshot_20201214_214802.png" width="200" height="395"><br>
 For ranging beacons, we are using [Estimate SDK](https://developer.estimote.com/android/tutorial/part-3-ranging-beacons/).<br>
 Beacons emit signals at certain intervals. Which then is received by App. App also gets signal strength value using which App can a rough idea where user can be.<br>
 For the current scenario, we have 3 beacons and hence 3 regions.<br>
