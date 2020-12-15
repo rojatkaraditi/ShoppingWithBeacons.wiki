@@ -31,6 +31,9 @@ We have used MongoDB database for our application. The database resides on an At
 
 **1. The database has an items collection which will store the following fields for an item.**
 
+<img src="https://github.com/rojatkaraditi/ShoppingWithBeacons/blob/master/Images/DB.png" width="1000" height="500"><br>
+[Database schema](https://github.com/rojatkaraditi/ShoppingWithBeacons/blob/master/Images/DB.png)
+
 - _id : unique id of the item
 - price : price of the item
 - discount : discount available on the item
