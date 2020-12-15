@@ -1,5 +1,7 @@
 Welcome to the ShoppingWithBeacons wiki!
 
-for more information on App, [click here](https://github.com/rojatkaraditi/ShoppingWithBeacons/wiki/App) 
+For information about the App please visit our [Wiki page for Android App](https://github.com/rojatkaraditi/ShoppingWithBeacons/wiki/App) 
 
-for more information on Server, [click here](https://github.com/rojatkaraditi/ShoppingWithBeacons/wiki/Node.js-Server)
+For information regarding the Server please visit our [Wiki page for Node.js Server](https://github.com/rojatkaraditi/ShoppingWithBeacons/wiki/Node.js-Server)
+
+For the demo video of our application please visit our [Youtube video](https://youtu.be/anosK920yWE)
