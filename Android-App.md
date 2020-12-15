@@ -25,8 +25,10 @@ As the user comes near any of the beacon App will show designated region items.
 ## `Problem and Solution`
 When a user is in the middle of two beacons App will detect either of the 2 beacons as the nearest beacon, which can be different for every iteration (ranging). In such a case, the App will refresh items frequently. Too frequent refresh can have a negative effect on user experience.<be>
 
-For solution, App waits for 3 consecutive same beacons as the nearest beacon. 
-- For this, App saves the last 3 results of ranging (only the last 3 nearest beacons).
-- If the last 3 results are the same then App shows items of a region designated to the last nearest beacon.
+For solution, App waits for 4 consecutive same beacons as the nearest beacon in ranging result. 
+- For this, App saves the last 4 results of ranging (only the last 4 nearest beacons).
+- If the last 4 results are the same then App shows items of a region designated to the last nearest beacon.
 - Else App will not change the current items.
-- If the App does not detect any reasons for 45 seconds it will show every item.
+- Also, as beacons are not detected as quick, App has a timer running for 4 seconds, if in 4 seconds there are no beacons found, the app assumes that the user is still near the last nearest beacon and add that beacons as the result of ranging (add a simulated ranging result).
+- whenever any beacon is discovered currently running 4-seconds timer is stopped and new is set.
+- At last, if the App does not detect any beacons for 45 seconds it will show every item.
